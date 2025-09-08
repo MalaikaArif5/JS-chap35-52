@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Assignments (35–52)</title>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <h1>JavaScript Assignments</h1>
+
+  <!-- Assignment 35-38 -->
+  <h2>Functions (35–38)</h2>
+  <button onclick="showDateTime()">Show Date & Time</button>
+  <br><br>
+
+  <input type="text" id="fname" placeholder="First Name">
+  <input type="text" id="lname" placeholder="Last Name">
+  <button onclick="greetUser()">Greet User</button>
+  <br><br>
+
+  <input type="number" id="num1" placeholder="Number 1">
+  <input type="number" id="num2" placeholder="Number 2">
+  <button onclick="addNumbers()">Add Numbers</button>
+  <br><br>
+
+  <input type="number" id="calc1" placeholder="Num 1">
+  <input type="number" id="calc2" placeholder="Num 2">
+  <input type="text" id="operator" placeholder="+, -, *, /">
+  <button onclick="calculator()">Calculate</button>
+  <br><br>
+
+  <!-- More Q buttons -->
+  <button onclick="squarePrompt()">Square</button>
+  <button onclick="factorialPrompt()">Factorial</button>
+  <button onclick="countingPrompt()">Counting</button>
+  <button onclick="hypotenusePrompt()">Hypotenuse</button>
+  <button onclick="rectangleAreaPrompt()">Rectangle Area</button>
+  <button onclick="palindromePrompt()">Palindrome Check</button>
+  <button onclick="capitalizePrompt()">Capitalize Words</button>
+  <button onclick="longestWordPrompt()">Find Longest Word</button>
+  <button onclick="countLetterPrompt()">Count Letter</button>
+  <button onclick="circlePrompt()">Circle Properties</button>
+
+  <hr>
+
+  <!-- Assignment 43-48 -->
+  <h2>Events (43–48)</h2>
+  <a href="#" onclick="alertLink()">Click Me (Alert)</a><br><br>
+
+  <img src="https://via.placeholder.com/100" onclick="alert('Mobile clicked')" alt="Mobile 1">
+  <img src="https://via.placeholder.com/100" onclick="alert('Mobile clicked')" alt="Mobile 2">
+  <br><br>
+
+  <table border="1" id="studentTable">
+    <tr><th>Name</th><th>Action</th></tr>
+    <tr><td>Mark</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    <tr><td>John</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+  </table>
+  <br><br>
+
+  <img id="hoverImg" src="https://via.placeholder.com/150/0000FF" 
+       onmouseover="changeImage()" onmouseout="resetImage()">
+  <br><br>
+
+  <p>Counter: <span id="counter">0</span></p>
+  <button onclick="increaseCounter()">Increase</button>
+  <button onclick="decreaseCounter()">Decrease</button>
+
+  <hr>
+
+  <!-- Assignment 49-52 -->
+  <h2>Forms & Table (49–52)</h2>
+  <form onsubmit="signupForm(event)">
+    <input type="text" id="sname" placeholder="Name">
+    <input type="email" id="semail" placeholder="Email">
+    <button type="submit">Sign Up</button>
+  </form>
+  <p id="formData"></p>
+
+  <div>
+    <p id="itemDetail">This is short detail... </p>
+    <button onclick="readMore()">Read More</button>
+  </div>
+
+  <h3>Student Table with Edit/Delete</h3>
+  <form onsubmit="addStudent(event)">
+    <input type="text" id="stName" placeholder="Student Name">
+    <input type="text" id="stClass" placeholder="Class">
+    <button type="submit">Add Student</button>
+  </form>
+  <table border="1" id="studentData">
+    <tr><th>Name</th><th>Class</th><th>Action</th></tr>
+  </table>
+
+  <div id="editForm" style="display:none;">
+    <h4>Edit Student</h4>
+    <input type="text" id="editName">
+    <input type="text" id="editClass">
+    <button onclick="updateStudent()">Update</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
